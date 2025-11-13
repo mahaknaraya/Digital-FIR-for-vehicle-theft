@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital FIR - Vehicle Theft</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Digital FIR for Vehicle Theft</h1>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Register FIR</h2>
+      <form id="firForm" action="register_fir.php" method="POST">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="contact">Contact Number:</label>
+        <input type="text" id="contact" name="contact" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="vehicle">Vehicle Number:</label>
+        <input type="text" id="vehicle" name="vehicle" required>
+
+        <label for="location">Theft Location:</label>
+        <input type="text" id="location" name="location" required>
+
+        <label for="date">Date of Theft:</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="description">Incident Description:</label>
+        <textarea id="description" name="description" rows="4" required></textarea>
+
+        <button type="submit">Submit FIR</button>
+      </form>
+    </section>
+
+    <section id="confirmation" style="display: none;">
+      <h3>FIR Submitted Successfully!</h3>
+      <p>Your FIR has been recorded. Authorities will contact you shortly.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Digital FIR System | Made for educational purposes only.</p>
+  </footer>
+
+  <script>
+    // Optional confirmation (can be extended)
+    document.getElementById('firForm').addEventListener('submit', function() {
+      document.getElementById('confirmation').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
